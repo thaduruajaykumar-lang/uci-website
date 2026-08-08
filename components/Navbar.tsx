@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, Phone } from "lucide-react";
 import { company, navLinks } from "@/lib/company";
@@ -16,9 +17,13 @@ export default function Navbar() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
-          <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent text-lg font-bold text-white">
-            UCI
-          </div>
+          <Image
+            src="/images/logo/logo.png"
+            alt="Universal Cooling Industries logo"
+            width={44}
+            height={44}
+            className="h-11 w-11 rounded-lg"
+          />
           <div className="leading-tight">
             <p className="text-sm font-bold uppercase tracking-wide text-white sm:text-base">
               Universal Cooling

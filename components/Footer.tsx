@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, Mail, MapPin } from "lucide-react";
 import { company, navLinks } from "@/lib/company";
 import { products } from "@/lib/products";
@@ -15,9 +16,13 @@ export default function Footer() {
           {/* Company */}
           <div>
             <div className="mb-4 flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent text-lg font-bold text-white">
-                UCI
-              </div>
+              <Image
+                src="/images/logo/logo.png"
+                alt="Universal Cooling Industries logo"
+                width={44}
+                height={44}
+                className="h-11 w-11 rounded-lg"
+              />
               <p className="text-sm font-bold uppercase tracking-wide text-white">
                 {company.name}
               </p>
