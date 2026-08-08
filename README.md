@@ -67,6 +67,30 @@ treating it as production-ready. See "Testing" below.
 - Set up `EMAIL_USER` / `EMAIL_PASS` in Vercel's environment variables
   for production
 
+## Pushing to GitHub
+
+This folder already has a local git repo with milestone commits. To
+push it:
+
+```
+git remote add origin <your-github-repo-url>
+git branch -M main
+git status          # confirm .env.local / node_modules are NOT listed
+git push -u origin main
+```
+
+## Deploying to Vercel
+
+1. Import the GitHub repo in Vercel.
+2. In Vercel's project settings → Environment Variables, add:
+   - `EMAIL_USER`
+   - `EMAIL_PASS` (Gmail App Password, not your normal password)
+   - `NEXT_PUBLIC_SITE_URL` (your real production domain, once known)
+3. Deploy. Vercel runs `npm run build` automatically — check the build
+   log for errors before considering it live.
+4. Connect your custom domain once ready (the site doesn't hard-code
+   any temporary deployment URL).
+
 ## Important notes
 
 - The "poltudate cooling towers" product is intentionally **not**
