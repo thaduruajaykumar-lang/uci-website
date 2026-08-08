@@ -57,8 +57,10 @@ treating it as production-ready. See "Testing" below.
 
 ## Still to do
 
-- Replace placeholder image paths in `public/images/...` with real
-  company photos (logo, hero, product, gallery, project images)
+- Swap the on-brand placeholder images (navy/orange, labeled) in
+  `public/images/...` for real company photos — they're only there so
+  the site renders correctly until real photos arrive. Same filenames,
+  same folders — just replace the files and nothing else needs to change.
 - Add real project entries to `lib/projects.ts` once the company
   supplies verified project details (client, location, description) —
   it's intentionally empty right now
