@@ -35,7 +35,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
           {navLinks.map((link) => {
             const isActive = pathname === link.href;
             return (
@@ -59,7 +59,7 @@ export default function Navbar() {
         <div className="hidden items-center gap-3 lg:flex">
           <a
             href={company.phoneLink}
-            className="flex items-center gap-2 text-sm font-medium text-gray-200 hover:text-accent-300"
+            className="hidden items-center gap-2 text-sm font-medium text-gray-200 hover:text-accent-300 xl:flex"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
             {company.phoneDisplay}

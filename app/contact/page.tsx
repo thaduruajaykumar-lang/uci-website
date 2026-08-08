@@ -71,11 +71,11 @@ export default function ContactPage() {
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent-50">
                       <card.icon className="h-5 w-5 text-accent" aria-hidden="true" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-xs font-semibold uppercase tracking-wide text-gray-500">
                         {card.label}
                       </p>
-                      <p className="mt-1 text-sm font-medium text-navy">
+                      <p className="mt-1 break-words text-sm font-medium text-navy">
                         {card.value}
                       </p>
                     </div>

@@ -28,7 +28,7 @@ export default function CTASection({
           >
             {primaryLabel}
           </Link>
-          <WhatsAppButton variant="outline" />
+          <WhatsAppButton variant="outline" className="w-full sm:w-auto" />
         </div>
       </div>
     </section>
